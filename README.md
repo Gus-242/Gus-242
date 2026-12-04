@@ -1,44 +1,42 @@
-# Привет, я Gus-242 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Привет%2C+я+Gus-242+%F0%9F%91%8B;Пишу+код;Ломаю+билды;Чиню+их+снова" alt="Typing SVG" />
+</h1>
 
-🚀 Разработчик. Пишу код, ломаю билды, чиню их снова.
-
----
-
-## 🧠 Чем занимаюсь
-
-- 🔭 Сейчас работаю над личными проектами
-- 🌱 Изучаю новое каждый день
-- 💬 Открыт к сотрудничеству и интересным идеям
-- ⚡ Люблю чистый код и деплой в пятницу (почти)
+<h3 align="center">Разработчик · Люблю чистый код и работает с первого раза</h3>
 
 ---
 
-## 🛠️ Стек
+### 🧠 Сейчас
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+- 🔭 Копаюсь в личных проектах
+- 🌱 Учусь новому каждый день
+- 💬 Открыт к интересным идеям и коллабам
 
 ---
 
-## 📊 Статистика
+### 🛠️ Стек
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Gus-242&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Gus-242&layout=compact&theme=tokyonight&hide_border=true)
-
-![Streak](https://streak-stats.demolab.com?user=Gus-242&theme=tokyonight&hide_border=true)
+<p align="center">
+  <a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,git,linux,docker,vscode&theme=dark" /></a>
+</p>
 
 ---
 
-## 😄 Дев-шутка
+### 📊 Цифры
 
-<img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Joke Card" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gus-242&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
+  <img height="165" src="https://streak-stats.demolab.com?user=Gus-242&theme=tokyonight&hide_border=true&background=0" />
+</p>
+
+<p align="center">
+  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gus-242&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
+</p>
 
 ---
 
-<p align="center"><i>«Работает на моей машине» — одобрено ✅</i></p>
+### 😄
+
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Dev joke" />
+</p>
