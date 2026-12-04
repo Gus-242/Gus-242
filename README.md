@@ -10,8 +10,6 @@
 - 🌱 Учусь новому каждый день
 - 💬 Открыт к интересным идеям и коллабам
 
-### 🛠️ Стек
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,git,linux,docker,vscode&theme=dark" />
 </p>
@@ -27,17 +25,6 @@
   <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gus-242&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
 </p>
 
-### 🏆 Трофеи
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gus-242&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="trophies" />
-</p>
-
-### 📈 Активность
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gus-242&theme=tokyo-night&hide_border=true&bg_color=00000000" alt="activity graph" />
-</p>
 
 ### 🐍 Змейка
 
@@ -48,10 +35,5 @@
   </picture>
 </p>
 
-### 😄
-
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Dev joke" />
-</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=120&section=footer" alt="footer" />
