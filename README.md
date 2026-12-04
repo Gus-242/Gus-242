@@ -14,8 +14,6 @@
   <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,git,linux,docker,vscode&theme=dark" />
 </p>
 
-### 📊 Цифры
-
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Gus-242&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" />
   <img height="165" src="https://streak-stats.demolab.com?user=Gus-242&theme=tokyonight&hide_border=true&background=0" />
@@ -24,9 +22,6 @@
 <p align="center">
   <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gus-242&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
 </p>
-
-
-### 🐍 Змейка
 
 <p align="center">
   <picture>
