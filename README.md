@@ -1,11 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=180&section=header&text=Gus-242&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=dev%20%C2%B7%20code%20%C2%B7%20coffee&descSize=18&descAlignY=65" alt="header" />
 
-### 🧠 Сейчас
-
-- 🔭 Копаюсь в личных проектах
-- 🌱 Учусь новому каждый день
-- 💬 Открыт к интересным идеям и коллабам
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,git,linux,docker,vscode&theme=dark" />
 </p>
