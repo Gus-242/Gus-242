@@ -11,13 +11,10 @@
 </p>
 
 <p align="center">
-  
   <img height="165" src="https://streak-stats.demolab.com?user=Gus-242&theme=tokyonight&hide_border=true&background=0" />
 </p>
 
-<p align="center">
-  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gus-242&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" />
-</p>
+
 
 <p align="center">
   <picture>
