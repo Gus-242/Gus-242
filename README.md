@@ -1,9 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=180&section=header&text=Gus-242&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=dev%20%C2%B7%20code%20%C2%B7%20coffee&descSize=18&descAlignY=65" alt="header" />
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=550&lines=Привет%2C+я+Gus-242+%F0%9F%91%8B;Пишу+код;Ломаю+билды;Чиню+их+снова" alt="Typing SVG" />
-</h3>
-
 ### 🧠 Сейчас
 
 - 🔭 Копаюсь в личных проектах
